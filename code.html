@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fighter Arena</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body>
+  <div id="top">
+    <div class="health blue"><div id="health1"></div></div>
+    <div id="timer">60</div>
+    <div class="health red"><div id="health2"></div></div>
+  </div>
+
+  <canvas id="game" width="800" height="450"></canvas>
+
+  <div id="controls">
+    <button id="left">◀</button>
+    <button id="right">▶</button>
+    <button id="jump">JUMP</button>
+    <button id="punch">PUNCH</button>
+    <button id="kick">KICK</button>
+  </div>
+
+  <div id="overlay" class="hidden">
+    <h1 id="winner">BLUE WINS!</h1>
+    <button id="restart">PLAY AGAIN</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
